@@ -2,7 +2,7 @@
 sensor:
   - platform: rest
     name: green_time_forecast
-    resource: "https://function-1009525291166.europe-west10.run.app/forecast"
+    resource: "https://function-878407950153.europe-west1.run.app/forecast"
     method: POST
     headers:
       Authorization: "Bearer 37f1"

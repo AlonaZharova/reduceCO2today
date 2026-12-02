@@ -12,7 +12,7 @@ async function fetchAndSaveMultipleRegions(regions) {
     console.log("Fetching and saving data for regions:", regions);
     try {
       for (const region of regions) {
-        const url = `https://function-1009525291166.europe-west10.run.app/forecast`;
+        const url = `https://function-878407950153.europe-west1.run.app/forecast`;
         // const response = await axios.post(url, { region }); // Pass the region in the request body
         const response = await axios.post(url, { region }, {
           headers: {

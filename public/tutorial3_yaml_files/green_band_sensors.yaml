@@ -1,16 +1,16 @@
 # green_band_sensors.yaml
 # Replace YOUR_API_KEY and the country code before use.
-# Country codes match the API docs, for example "DE", "FR", or "US".
+# The request field is countryCode. Values match the API docs, for example "DE", "FR", or "US".
 # Coordinates work too: '{"lat": "52.52", "lng": "13.40"}'
 sensor:
   - platform: rest
     name: green_band_forecast
-    resource: "https://function-1009525291166.europe-west10.run.app/carbon-bands"
+    resource: "https://function-878407950153.europe-west1.run.app/carbon-bands"
     method: POST
     headers:
       Authorization: "Bearer YOUR_API_KEY"
       Content-Type: "application/json"
-    payload: '{"country": "DE"}'
+    payload: '{"countryCode": "DE"}'
     value_template: "{{ value_json.message }}"
     json_attributes:
       - greenBands

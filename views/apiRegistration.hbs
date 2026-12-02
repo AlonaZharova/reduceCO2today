@@ -42,7 +42,8 @@
 
             <div class="mt-8 p-4 bg-customThree/20 rounded-lg border border-customThree/30">
               <h3 class="text-lg font-semibold mb-3 text-customThree">Available Endpoints</h3>
-              <p class="text-sm text-gray-300 mb-4">Click on any endpoint to see detailed information</p>
+              <p class="text-sm text-gray-300 mb-2">Click on any endpoint to see detailed information</p>
+              <p class="text-sm text-gray-300 mb-4">Base URL: <code class="text-customEight">https://function-878407950153.europe-west1.run.app</code></p>
               <div class="space-y-3">
                 <!-- Green Endpoint -->
                 <div
@@ -217,7 +218,7 @@
                         <div class="bg-gray-800/50 rounded p-2">
                           <strong class="text-customEight">Using Country Code:</strong>
                           <pre
-                            class="text-xs text-gray-300 whitespace-pre-wrap break-words">{<br>  "country": "DE"<br>}</pre>
+                            class="text-xs text-gray-300 whitespace-pre-wrap break-words">{<br>  "countryCode": "DE"<br>}</pre>
                         </div>
                       </div>
                       <div>
@@ -413,8 +414,8 @@
           <div class="bg-customFour/20 rounded-lg p-4 border border-customFour/30">
             <h3 class="text-lg font-semibold mb-2 text-customFour">Usage Example</h3>
             <code class="text-sm text-gray-300 block">
-              curl -H "Authorization: Bearer ${apiKey}" <br>
-              https://api.reduceco2today.com/green?latitude=52.5200&longitude=13.4050
+              curl -X POST -H "Authorization: Bearer ${apiKey}" -H "Content-Type: application/json" -d '{"countryCode":"DE"}' <br>
+              https://function-878407950153.europe-west1.run.app/carbon-bands
             </code>
           </div>
           
